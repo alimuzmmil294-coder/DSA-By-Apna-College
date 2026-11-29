@@ -1,25 +1,18 @@
 // Practice functions for arithmetic, factorials, combinations, and primes.
 #include <iostream>
+#include <cstdlib>
 using namespace std;
 
 // Adds two numbers and prints the result.
 double add(double a, double b)
 {
-    // Print the sum of two values.
-    cout << a + b;
+    return a + b;
 }
 
 // Prints the smaller of two integers.
 int minOfTwo(int a, int b)
 {
-    if (a < b)
-    {
-        cout << a << " :is smallers than :" << b << endl;
-    }
-    else
-    {
-        cout << b << " :is smallers than :" << a << endl;
-    }
+    return a < b ? a : b;
 }
 
 // Calculates the factorial of a number and prints it.
@@ -30,13 +23,20 @@ int Fact(int n)
     {
         fact *= i;
     }
-    cout << "Factorial of " << n << " is " << fact << endl;
-    ;
+    return fact;
 }
 
 int sumOfDigits(int num)
 {
-    // Reserved exercise: calculate and return the digits' sum.
+    // Add each decimal digit, including digits from negative inputs.
+    num = abs(num);
+    int sum = 0;
+    while (num > 0)
+    {
+        sum += num % 10;
+        num /= 10;
+    }
+    return sum;
 }
 /**
  * Calculates the binomial coefficient (N choose R) using factorials.
@@ -133,16 +133,17 @@ void printAllPrimeNumbers(int n){
 }
 
 void fibonaccir(int n){
-    // Reserved exercise for generating the first n Fibonacci values.
+    // Print the first n Fibonacci values.
     int first =0;
     int second = 1;
-    int next;
-
-    for (int i = 0; i <= n; i++)
+    for (int i = 0; i < n; i++)
     {
-        
+        cout << first << " ";
+        int next = first + second;
+        first = second;
+        second = next;
     }
-    
+    cout << endl;
 }
 
 // Program entry point: demonstrates basic arithmetic and utility functions.

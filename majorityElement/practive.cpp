@@ -36,15 +36,19 @@ vector<int> pairSum(vector<int> arr, int targt)
     return ans; // Returns an empty vector if no valid pair exists
 }
 
-// Finds the majority element (appearing > n/2 times) using sorting
-// Time: O(n log n), Space: O(1)
+// Finds the majority element (appearing > n/2 times) using sorting.
+// Returns -1 when the input has no majority element.
 int majoOptimze(vector<int> arr)
 {
+    if (arr.empty())
+    {
+        return 0;
+    }
     sort(arr.begin(), arr.end()); // Group identical elements together
     int freq = 1;
     int ans = arr[0];
 
-    for (int i = 1; i < arr.size(); i++)
+    for (size_t i = 1; i < arr.size(); i++)
     {
         if (arr[i] == arr[i - 1])
         {
@@ -56,9 +60,12 @@ int majoOptimze(vector<int> arr)
             freq = 1;
             ans = arr[i];
         }
-        // Note: Typically, you check `if (freq > arr.size() / 2) return ans;` here
+        if (freq > static_cast<int>(arr.size()) / 2)
+        {
+            return ans;
+        }
     }
-    return ans;
+    return -1;
 }
 
 // Finds the majority element using Boyer-Moore Voting Algorithm
@@ -68,8 +75,6 @@ int mooreVoting(vector<int> arr)
 {
     int candidate = 0;
     int count = 0;
-    int ans = 0; // Unused variable
-
     for (int val : arr)
     {
         // Pick a new candidate whenever the previous candidate's votes cancel out
