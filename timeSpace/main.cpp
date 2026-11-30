@@ -28,6 +28,30 @@ int majorityCandidate(const vector<int> &arr)
     }
     return candidate;
 }
+
+int fact(int n)
+{
+    if (n == 0)
+    {
+        return 1;
+    }
+    else
+    {
+        return n * fact(n - 1);
+    }
+}
+
+int fibb(int n)
+{
+    if (n == 0 || n == 1)
+    {
+        return n;
+    }
+    else
+    {
+        return fibb(n - 1) + fibb(n - 2);
+    }
+}
 int main()
 {
     // O(1) - Constant time complexity
@@ -94,6 +118,8 @@ int main()
         cout << bubbleSortArr[i] << " ";
     }
     cout << endl;
+    cout << "Factorial through recursion is : " << fact(5) << endl;
+    cout << "Fibonacci through recursion is : " << fibb(10) << endl;
     // The program performs constant work and prints one greeting.
     cout << "Hello, Muzammil Ali!";
     cout << "Hello, Muzammil Ali!";
