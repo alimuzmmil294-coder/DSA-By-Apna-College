@@ -1,4 +1,4 @@
-// Demonstrates constant, linear, and majority-element operations.
+// Demonstrates complexity examples, recursion, searching, sorting, and majority candidates.
 #include <iostream>
 #include <algorithm>
 #include <vector>
@@ -114,7 +114,7 @@ int main()
     cout << "the sorted array is :";
     for (int i = 0; i < bubbleSize; i++)
     {
-        /* code */
+        // Print the sorted values after bubble sort.
         cout << bubbleSortArr[i] << " ";
     }
     cout << endl;

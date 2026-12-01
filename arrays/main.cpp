@@ -96,8 +96,7 @@ int main()
     cout<< " This is just for GitHub streak!: Day 5";
     cout<< " This is just for GitHub streak!: Day 6";
     cout<< " This is just for GitHub streak!: Day 7";
-    // Print a greeting before exiting.
-    // Print a greeting before exiting.
+    // Print the practice greetings before exiting.
     cout<< " This is just for GitHub streak!: Day 8";
     cout<< " This is just for GitHub streak!: Day 9";
     cout<< " This is just for GitHub streak!: Day 10";

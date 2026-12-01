@@ -1,6 +1,6 @@
 # DSA Practice Repository
 
-Beginner-friendly C++ programs for practicing programming fundamentals, problem solving, and introductory data structures and algorithms. Each folder contains small, independent exercises.
+Beginner-friendly C++ programs for practicing programming fundamentals, problem solving, and introductory data structures and algorithms.
 
 ## Repository Structure
 
@@ -17,44 +17,23 @@ DSA/
 ├── kadaneAlghorithm/practice.cpp
 ├── majorityElement/main.cpp
 ├── majorityElement/practive.cpp
+├── buySell/main.cpp
 └── timeSpace/main.cpp
 ```
 
+Compiled `.exe` files may also be present; the `.cpp` files are the learning sources.
+
 ## Topics Covered
 
-### Variables, Data Types, and Operators
-
-`Variable, Data types and Operators/demo.cpp` introduces basic output, variables, and a simple C++14 program.
-
-### Conditions and Loops
-
-`conditions-and-loops/main.cpp` demonstrates character checks, the ternary operator, `while`, `do-while`, and `for` loops, odd/even sums, prime checking, sums of numbers divisible by three, and factorial calculation.
-
-### Functions
-
-`functions/main.cpp` contains practice functions for addition, comparison, factorials, combinations using `nCr`, prime checking, and printing primes. It also contains unfinished exercises for digit sums and Fibonacci numbers.
-
-### Arrays and Searching
-
-`arrays/main.cpp` demonstrates scope, array traversal, linear search, finding minimum and maximum values with their indices, and checking repeated values. It also contains commented practice notes for postfix/prefix evaluation and balanced brackets.
-
-### Patterns
-
-The programs in `patterns/` practice nested loops and output formatting, including alphabet, number, star, pyramid, multiplication-table, and diamond-like patterns. `practice.cpp` provides interactive alphabet and star-pattern exercises.
-
-### Maximum Subarray Sum
-
-`kadaneAlghorithm/main.cpp` prints contiguous subarrays and practices maximum-subarray calculations with several sample arrays. `practice.cpp` applies a linear scan and reports the maximum sum together with its start and end indices.
-
-### Pair Sum and Majority Element
-
-`majorityElement/main.cpp` uses the two-pointer technique to find two values in a sorted array whose sum matches a target.
-
-`majorityElement/practive.cpp` contains pair-sum practice plus sorting-based and Boyer–Moore voting implementations for finding a majority element. These majority algorithms assume that a valid majority element exists.
-
-### Time and Space Basics
-
-`timeSpace/main.cpp` is a minimal console-output program used as a starting point for discussing runtime and space complexity.
+- **Variables and operators:** Basic output, variables, and a C++14 introductory program.
+- **Conditions and loops:** Character checks, ternary expressions, `while`, `do-while`, and `for` loops, odd/even sums, prime checks, divisibility, and factorials.
+- **Functions:** Addition, comparisons, factorials, combinations (`nCr`), digit sums, prime checks, and prime generation. Fibonacci practice is also included.
+- **Arrays and searching:** Scope, traversal, linear search, minimum/maximum values and indices, repeated values, and notes for expression evaluation and balanced brackets.
+- **Patterns:** Alphabet, number, star, pyramid, multiplication-table, and diamond-like nested-loop patterns.
+- **Maximum subarray sum:** Brute-force and linear-scan practice, including start and end indices.
+- **Pair sum and majority elements:** Two-pointer pair sum, sorting-based majority detection, and Boyer-Moore voting.
+- **Buy and sell:** Normal and binary exponentiation plus maximum one-transaction stock profit.
+- **Time and space basics:** Constant and linear work, searching, bubble sort, recursive factorial/Fibonacci, and majority candidates.
 
 ## How to Compile and Run
 
@@ -67,13 +46,6 @@ g++ ".\conditions-and-loops\main.cpp" -o ".\conditions-and-loops\main.exe"
 & ".\conditions-and-loops\main.exe"
 ```
 
-For a folder name containing spaces, quote the path:
-
-```powershell
-g++ ".\Variable, Data types and Operators\demo.cpp" -o ".\Variable, Data types and Operators\demo.exe"
-& ".\Variable, Data types and Operators\demo.exe"
-```
-
 ### Linux and macOS
 
 ```bash
@@ -81,21 +53,24 @@ g++ "conditions-and-loops/main.cpp" -o "conditions-and-loops/main"
 ./conditions-and-loops/main
 ```
 
+Quote paths containing spaces, such as `Variable, Data types and Operators/demo.cpp`.
+
 ## Suggested Learning Order
 
 1. Variables, data types, and operators
 2. Conditions and loops
 3. Functions
 4. Arrays and linear search
-5. Nested loops and patterns
+5. Nested-loop patterns
 6. Pair sum and majority-element techniques
 7. Maximum subarray-sum algorithms
+8. Exponentiation, stock profit, recursion, sorting, and complexity analysis
 
 ## Notes
 
 - Some exercises are intentionally incomplete or commented out for practice.
 - Programs use console input and output through `cin` and `cout`.
-- Compiled `.exe` files may be present, but the `.cpp` files are the source files used for learning and development.
+- Majority candidates should be frequency-verified when a valid majority is not guaranteed.
 - The project can be extended with strings, recursion, sorting, stacks, queues, and linked lists.
 
 ## Author

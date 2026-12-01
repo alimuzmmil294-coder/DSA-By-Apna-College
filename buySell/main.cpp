@@ -1,3 +1,4 @@
+// Practices exponentiation and maximum profit from one stock transaction.
 #include <iostream>
 using namespace std;
 int normalPower(int n, int m)
@@ -58,6 +59,7 @@ double practiceBinaryExpo(double base, int power)
 
 int bestBuy(int arr[], int size)
 {
+    // Track the lowest purchase price and the best profit seen so far.
     int bestBuy = arr[0];
     int maxProfit = 0;
     for (int i = 1; i < size; i++)
@@ -75,6 +77,24 @@ int bestBuy(int arr[], int size)
 }
 
 int sellAndBuy(int arr[], int size)
+{
+    // Return the maximum profit from buying before selling exactly once.
+    int bestBuy = arr[0], maxProfit = 0;
+    for (int i = 1; i < size; i++)
+    {
+        if (arr[i] < bestBuy)
+        {
+            bestBuy = arr[i];
+        }
+        else if (arr[i] - bestBuy > maxProfit)
+        {
+            maxProfit = arr[i] - bestBuy;
+        }
+    }
+    return maxProfit;
+}
+
+int bestBuyPractice(int arr[], int size)
 {
     int bestBuy = arr[0], maxProfit = 0;
     for (int i = 1; i < size; i++)

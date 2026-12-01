@@ -85,10 +85,10 @@ int main()
         }
     }
 
-    cout << "Sum of numbers from 1 to " << n << " is: " << sum << endl;
+    cout << "Sum of odd numbers from 1 to " << n << " is: " << sum << endl;
 
     cout << endl;
-    cout << "Sum of odd numbers from 1 to N, using while loop: " << endl;
+    cout << "Sum of even numbers from 1 to N, using while loop: " << endl;
 
     // While loop to calculate the sum of even numbers from 1 to N.
     int N = 6;
