@@ -56,13 +56,56 @@ double practiceBinaryExpo(double base, int power)
     return ans;
 }
 
+int bestBuy(int arr[], int size)
+{
+    int bestBuy = arr[0];
+    int maxProfit = 0;
+    for (int i = 1; i < size; i++)
+    {
+        if (arr[i] < bestBuy)
+        {
+            bestBuy = arr[i];
+        }
+        else if (arr[i] - bestBuy > maxProfit)
+        {
+            maxProfit = arr[i] - bestBuy;
+        }
+    }
+    return maxProfit, bestBuy;
+}
+
+int sellAndBuy(int arr[], int size)
+{
+    int bestBuy = arr[0], maxProfit = 0;
+    for (int i = 1; i < size; i++)
+    {
+        if (arr[i] < bestBuy)
+        {
+            bestBuy = arr[i];
+        }
+        else if (arr[i] - bestBuy > maxProfit)
+        {
+            maxProfit = arr[i] - bestBuy;
+        }
+    }
+    return maxProfit;
+}
 int main()
 {
     cout << "The Binary Power is: " << practiceBinaryExpo(2, 10) << endl;
-    
+
     cout << "The Power of " << normalPower(3, 3) << endl;
     cout << endl;
     cout << "The Binary Power is: " << binaryPower(2, 3) << endl;
+    cout << endl;
+    int arr[] = {7, 1, 5, 3, 6, 4};
+    cout << "The Best Buy is: " << bestBuy(arr, 6) << endl;
+    cout << endl;
+    int arr1[] = {10, 4, 6, 2, 8, 3, 12, 5, 1};
+    int size = sizeof(arr1) / sizeof(arr1[0]);
+    cout << "The Best Buy is : " << sellAndBuy(arr1, size) << endl;
+    cout << "The Max Profit sell is : " << sellAndBuy(arr1, size) << endl;
+
     cout << "Hello, Muzammil Ali!";
     return 0;
 }
