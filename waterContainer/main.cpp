@@ -33,12 +33,31 @@ int waterContainerPractice(vector<int> height)
     return maxWater;
 }
 
+int waterContainerOptimized(vector<int> height)
+{
+    int water = 0;
+    int lefts = 0;
+    int rights = height.size() - 1;
+    while (lefts < rights)
+    {
+        int width = rights - lefts;
+        int ht = min(height[lefts], height[rights]);
+        int area = width * ht;
+        water = max(water, area);
+
+        height[lefts] < height[rights] ? lefts++ : lefts--;
+    }
+    return water;
+}
+
 int main()
 {
     vector<int> heigth = {5, 3, 2, 8, 9, 10, 3};
     cout << "The maxWater Container is :" << waterContainer(heigth) << endl;
     vector<int> heigth2 = {5, 3, 2, 8, 9, 1, 3};
-    cout << "The maxWater Container is :" << waterContainerPractice(heigth2) << endl;
+    cout << "The maxWater Container(practice) is :" << waterContainerPractice(heigth2) << endl;
+    vector<int> heigth3 = {5, 3, 2, 8, 9, 1, 3, 10, 18, 14, -1};
+    cout << "The maxWater Container through optimized way is :" << waterContainerPractice(heigth3) << endl;
 
     cout << "Hello, Muzammil Ali!";
     return 0;
