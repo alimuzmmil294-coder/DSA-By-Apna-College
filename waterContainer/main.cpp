@@ -1,8 +1,10 @@
+// Compares brute-force and two-pointer approaches to the container problem.
 #include <iostream>
 #include <vector>
 using namespace std;
 int waterContainer(vector<int> hieght)
 {
+    // Check every pair of vertical lines and keep the largest area.
     int maxWater = 0;
     for (int i = 0; i < hieght.size(); i++)
     {
@@ -19,6 +21,7 @@ int waterContainer(vector<int> hieght)
 
 int waterContainerPractice(vector<int> height)
 {
+    // A second quadratic implementation of the same area calculation.
     int maxWater = 0;
     for (int i = 0; i < height.size(); i++)
     {
@@ -35,6 +38,7 @@ int waterContainerPractice(vector<int> height)
 
 int waterContainerOptimized(vector<int> height)
 {
+    // The two-pointer approach reduces the search to linear time.
     int water = 0;
     int lefts = 0;
     int rights = height.size() - 1;
